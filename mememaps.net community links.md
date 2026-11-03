@@ -1,6 +1,6 @@
 ---
 uuid: 6873fd63-e587-423f-8894-0f79026b83fa
-share: false
+share: true
 ---
 
 ## Community Links
