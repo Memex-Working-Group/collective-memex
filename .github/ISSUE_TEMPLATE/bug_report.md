@@ -4,6 +4,8 @@ about: Something about Quartz isn't working the way you expect
 title: ""
 labels: bug
 assignees: ""
+uuid: 3cc8ad3f-14ce-49b6-b453-540e13440a7b
+share: false
 ---
 
 **Describe the bug**
