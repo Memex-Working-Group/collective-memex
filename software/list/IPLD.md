@@ -63,7 +63,7 @@ go install github.com/peergos/ipfs-nucleus@main
 		* Distribute power
 	* [Jay Graber on X: "I wrote an ecosystem review of decentralized social protocols to help inform early @bluesky discussions, published today. Reach out if you have feedback or want to discuss!" / X](https://twitter.com/arcalinea/status/1352316972654944257)
 	* Federated verses p2p erses Blockchain
-	* [[Bluesk]] run on [[AT Protocol]]
+	* [[Bluesky]] run on [[AT Protocol]]
 
 ## Tweets
 
