@@ -4,8 +4,13 @@ about: Something about Quartz isn't working the way you expect
 title: ""
 labels: bug
 assignees: ""
+<<<<<<< HEAD
 uuid: 3cc8ad3f-14ce-49b6-b453-540e13440a7b
 share: true
+=======
+uuid: 04eb3080-e02f-4eb9-aeb5-bb69939efa9a
+share: false
+>>>>>>> 7587290 (What was placed here)
 ---
 
 **Describe the bug**
