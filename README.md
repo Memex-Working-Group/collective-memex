@@ -23,3 +23,14 @@ pullSubmodule.sh
 #!/bin/bash
 git submodule update --init --recursive
 ```
+
+#### Publishing
+
+The site is built with [garden](https://github.com/zoravur/garden) using the `wiki` style (config in `.garden/garden.yaml`) and published to GitHub Pages by `.github/workflows/publish.yml` on every push to `master`.
+
+To preview locally:
+
+``` bash
+go install github.com/zoravur/garden/cmd/garden@latest
+garden serve -c .garden/garden.yaml
+```
