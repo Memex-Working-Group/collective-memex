@@ -1,0 +1,10 @@
+title: Memex Working Group
+description: The Memex Working Group's collective knowledge garden
+vault: ..
+out: ../dist
+# home is left blank so the root index.md is used as the landing page.
+style: wiki
+exclude:
+  - .github/**
+  - templates/**
+# public_only: true
